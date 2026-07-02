@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+*.log
+# рантайм-конфиг с projectId — не коммитим
+public/config.js
