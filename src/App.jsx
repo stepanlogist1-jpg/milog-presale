@@ -14,7 +14,7 @@ const MODULES = [
 ];
 
 const PLANS = [
-  { name: 'Free', price: '$0', tag: 'Get started', feats: ['1 seat', '20 quotes/mo', '5 TradeCalc checks', 'Tracking'] },
+  { name: 'Free', price: '$0', tag: 'Get started', feats: ['1 seat', '3 free actions / module', 'Try every module', 'No card required'] },
   { name: 'Starter', price: '$49', per: '/mo', feats: ['3 seats', '200 quotes', 'Invoicing', 'Mail (3 boxes)'] },
   { name: 'Business', price: '$199', per: '/mo', pop: true, feats: ['10 seats', 'TradeCalc + Sanctions', 'AI Inbox', 'CRM, Consolidation'] },
   { name: 'Enterprise', price: 'from $599', per: '/mo', feats: ['Unlimited', 'Full API', 'White-label', 'SLA + manager'] },
@@ -60,7 +60,7 @@ export default function App({ walletEnabled, apiBase }) {
         <div className="wrap hero-in">
           <span className="badge">● 9 modules live today · Presale 29 Sep 2026</span>
           <h1>The modular back office<br />for freight forwarders.</h1>
-          <p className="sub">Quotes, customs &amp; sanctions screening, tracking, invoicing and client comms — in one workspace. Pay only for the modules you use, in fiat or milog token.</p>
+          <p className="sub">Quotes, customs &amp; sanctions screening, tracking, invoicing and client comms — in one workspace. Pay only for the modules you use, in fiat or MIYA token.</p>
           <div className="row">
             <a href="#waitlist" className="btn btn-p big">Join the whitelist</a>
             <a href="#product" className="btn btn-s big">See the product</a>
@@ -94,7 +94,7 @@ export default function App({ walletEnabled, apiBase }) {
           <div className="sec-head">
             <div className="over">Pricing</div>
             <h2>Pay per module, or take a bundle</h2>
-            <p className="sec-sub">Prices in USD (EUR at parity). Annual −20%. Pay in milog token for an extra loyalty discount.</p>
+            <p className="sec-sub">Every module gives you 3 free actions a month — then top up MIYA or subscribe. Prices in USD (EUR at parity). Annual −20%. Pay in MIYA for an extra loyalty discount.</p>
           </div>
           <div className="plans">
             {PLANS.map((pl) => (
@@ -114,17 +114,18 @@ export default function App({ walletEnabled, apiBase }) {
       <section id="token" className="section dark">
         <div className="wrap">
           <div className="sec-head">
-            <div className="over" style={{ color: '#FF7A1A' }}>milog token</div>
+            <div className="over" style={{ color: '#FF7A1A' }}>MIYA token</div>
             <h2>A utility credit for the platform</h2>
-            <p className="sec-sub dk">Hold milog token and pay for services at a discount. Prices are always quoted in USD; the token amount is calculated at payment time from an on-chain oracle. It is a payments &amp; loyalty layer — not an investment.</p>
+            <p className="sec-sub dk">Hold MIYA token and pay for services at a discount. Prices are always quoted in USD; the token amount is calculated at payment time from an on-chain oracle. It is a payments &amp; loyalty layer — not an investment.</p>
           </div>
           <div className="tgrid">
-            <div className="tcard"><div className="tnum">Solana + BNB Chain</div><p>Two independent issuances (SPL &amp; BEP-20). Connect any major wallet.</p></div>
-            <div className="tcard"><div className="tnum">Pay &amp; save</div><p>Settle invoices in token for a fixed loyalty discount, subsidised from treasury.</p></div>
-            <div className="tcard"><div className="tnum">Fiat or crypto</div><p>Top up with USDT/USDC/SOL/BNB or a card via a licensed on-ramp.</p></div>
+            <div className="tcard"><div className="tnum">Solana-native</div><p>MIYA is a single SPL token on Solana — no bridge, no second issuance. Connect Phantom, Solflare or Backpack.</p></div>
+            <div className="tcard"><div className="tnum">Pay from any chain</div><p>Contribute in USDT/USDC on Ethereum, BNB Chain, Tron or Polygon — or SOL directly. Just add a Solana address to receive MIYA.</p></div>
+            <div className="tcard"><div className="tnum">Claim on Solana</div><p>After the presale, claim MIYA to your Solana wallet from an audited claim contract (vesting on-chain). No manual bridging.</p></div>
           </div>
+          <div className="xchain">Paid on Ethereum or BNB Chain? You still receive MIYA on Solana. During the sale we record your allocation against the Solana address you provide; after 29 Sep you claim your tokens there — safely, without bridges.</div>
           <div className="disc">
-            ⚠️ milog token is a <b>utility credit</b> for platform services. It is <b>not an investment, security, or a promise of profit</b>. Value may fluctuate. The presale is <b>not available to residents of the USA, China, or sanctioned jurisdictions</b>. Nothing here is financial advice. Token issuance and the public sale are subject to legal review, smart-contract audit and KYC/AML.
+            ⚠️ MIYA token is a <b>utility credit</b> for platform services. It is <b>not an investment, security, or a promise of profit</b>. Value may fluctuate. The presale is <b>not available to residents of the USA, China, or sanctioned jurisdictions</b>. Nothing here is financial advice. Token issuance and the public sale are subject to legal review, smart-contract audit and KYC/AML.
           </div>
         </div>
       </section>
@@ -137,7 +138,7 @@ export default function App({ walletEnabled, apiBase }) {
             {[
               ['Now', 'Product live', '9 modules on portal.milog.org, weekly releases'],
               ['Jul–Aug', 'Go West', 'English + German + Polish, in-app payments (fiat)'],
-              ['Aug–Sep', 'Token & audit', 'SPL + BEP-20 contracts, independent audit, multisig'],
+              ['Aug–Sep', 'Token & audit', 'MIYA SPL + claim contract on Solana, independent audit, multisig'],
               ['29 Sep', 'Presale / TGE', 'Whitelisted public round · KYC · geo-restricted'],
             ].map(([w, t, d], i) => (
               <div className="rstep" key={i}>
@@ -166,7 +167,7 @@ export default function App({ walletEnabled, apiBase }) {
           </div>
         </div>
         <div className="wrap fbottom">
-          <span>© 2026 milog. The milog token is a utility credit, not a security or investment. Not for US/China/sanctioned persons.</span>
+          <span>© 2026 milog. The MIYA token is a utility credit, not a security or investment. Not for US/China/sanctioned persons.</span>
         </div>
       </footer>
     </div>
